@@ -1,0 +1,123 @@
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f4f4f4;
+    color: #000;
+}
+
+/* Resume Container */
+.resume {
+    max-width: 900px;
+    background: #ffffff;
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 36px;
+    font-weight: 600;
+    color: #000;
+}
+
+.tagline {
+    color: #000;
+    margin-top: 6px;
+    font-size: 14px;
+}
+
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+    font-size: 13px;
+    color: #000;
+}
+
+/* Sections */
+section {
+    margin-bottom: 25px;
+}
+
+section h2 {
+    font-size: 18px;
+    color: #000;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #000;
+    padding-bottom: 5px;
+    font-weight: 600;
+}
+
+/* Content Items */
+.item {
+    margin-bottom: 12px;
+}
+
+.item h3 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #000;
+}
+
+.date {
+    font-size: 12px;
+    color: #000;
+}
+
+/* Skills */
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 8px;
+    list-style: none;
+}
+
+.skills li {
+    background: #eaeaea;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #000;
+}
+
+/* Lists */
+ul {
+    padding-left: 18px;
+}
+
+ul li {
+    font-size: 13px;
+    margin-bottom: 5px;
+    color: #000;
+}
+
+/* Paragraphs */
+p {
+    font-size: 13px;
+    color: #000;
+}
+
+/* Links (if any later) */
+a {
+    color: #000;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
